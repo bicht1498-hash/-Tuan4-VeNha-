@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Hover Style #7 – Xoay hình nền</title>
+  <style>
+    body {
+      background: #f4f4f4;
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .view {
+      width: 300px;
+      height: 200px;
+      margin: 10px;
+      border: 10px solid #fff;
+      overflow: hidden;
+      position: relative;
+      text-align: center;
+      box-shadow: 1px 1px 5px rgba(0,0,0,0.2);
+      background: #fff;
+      cursor: pointer;
+    }
+
+    .view img {
+      display: block;
+      width: 100%;
+      height: auto;
+      transition: transform 0.6s ease-in-out;
+      /* Hình nền sẽ xoay khi hover */
+    }
+
+    .view .mask {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0,0,0,0.6);
+      opacity: 0;
+      transform: rotate(0deg) scale(0.9);
+      transition: all 0.6s ease-in-out;
+    }
+
+    .view h2 {
+      color: #fff;
+      text-transform: uppercase;
+      font-size: 20px;
+      margin: 20px auto 0 auto;
+      transform: translateY(-20px) rotate(10deg);
+      opacity: 0;
+      transition: all 0.4s ease-in-out 0.2s;
+    }
+
+    .view p {
+      color: #fff;
+      font-size: 14px;
+      margin: 10px 20px;
+      transform: translateY(20px) rotate(-10deg);
+      opacity: 0;
+      transition: all 0.4s ease-in-out 0.3s;
+    }
+
+    .view a.info {
+      display: inline-block;
+      text-decoration: none;
+      padding: 8px 16px;
+      background: #fff;
+      color: #000;
+      text-transform: uppercase;
+      font-size: 12px;
+      margin-top: 10px;
+      transform: translateY(40px) rotate(15deg);
+      opacity: 0;
+      transition: all 0.4s ease-in-out 0.4s;
+    }
+
+    .view:hover img {
+      transform: rotate(15deg) scale(1.1);
+    }
+
+    .view:hover .mask {
+      opacity: 1;
+      transform: rotate(0deg) scale(1);
+    }
+
+    .view:hover h2,
+    .view:hover p,
+    .view:hover a.info {
+      transform: translateY(0) rotate(0deg);
+      opacity: 1;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="view">
+    <img src="https://cdn2.fptshop.com.vn/unsafe/Uploads/images/tin-tuc/168364/Originals/meme-con-meo%20(11).jpg" alt="Model Image">
+    <div class="mask">
+      <h2>Hover Style #7</h2>
+      <p>Hiệu ứng xoay nền + giữ hình sau hover.</p>
+      <a href="#" class="info">Xem thêm</a>
+    </div>
+  </div>
+
+</body>
+</html>
